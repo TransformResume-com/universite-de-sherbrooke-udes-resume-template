@@ -10,6 +10,14 @@
 
 A one-page resume for students and graduates of Universite de Sherbrooke in Sherbrooke, Quebec, applying in software and IT: education, experience, projects and technical skills. Single column, easy to read and friendly to applicant tracking systems. Edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of Universite de Sherbrooke (UdeS) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Universite de Sherbrooke resume template, Universite de Sherbrooke resume, Universite de Sherbrooke CV, UdeS resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
